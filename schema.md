@@ -2,28 +2,28 @@
 ## `users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| email           | string    | not null, indexed, unique |
-| first_name      | string    |                           |
-| last_name       | string    |                           |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique |
-| created_at      | datetime  | not null                  |
-| updates_at      | datetime  | not null                  |
+| `id`            | integer   | not null, primary key     |
+| `email`         | string    | not null, indexed, unique |
+| `first_name`    | string    |                           |
+| `last_name`     | string    |                           |
+|`password_digest`| string    | not null                  |
+| `session_token` | string    | not null, indexed, unique |
+| `created_at`    | datetime  | not null                  |
+| `updates_at`    | datetime  | not null                  |
 * index on email, unique: true
 * index on session_token, unique: true
-## shoes
+## `shoes`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
+| `id`        | integer   | not null, primary key |
+| `name       | string    | not null              |
 | style       | string    | not null              |
 | material    | string    | not null              |
 | gender      | string    | not null              |
 | price       | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-## items
+## `items`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -35,7 +35,7 @@
 | updated_at  | datetime  | not null              |
 * shoe_id references shoes
 * index on shoe_id
-## cart_items
+## `cart_items`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
