@@ -10,7 +10,7 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updates_at      | datetime  | not null                  |
-# shoes
+## shoes
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -19,3 +19,17 @@
 | material    | string    | not null              |
 | gender      | string    | not null              |
 | price       | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+## items
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| shoe_id     | integer   | not_null, foreign_key |
+| color       | string    | not null              |
+| size        | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## cart_items
