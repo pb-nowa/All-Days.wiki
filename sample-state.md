@@ -1,7 +1,7 @@
 ```js
 {
-entities: {
-items: {
+  entities: {
+    items: {
       1: {
         id: 1,
         color: "charcoal",
