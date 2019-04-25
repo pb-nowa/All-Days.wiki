@@ -10,6 +10,8 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updates_at      | datetime  | not null                  |
+* index on email, unique: true
+* index on session_token, unique: true
 ## shoes
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
