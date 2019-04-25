@@ -1,6 +1,6 @@
 {
 entities: {
-    items: {
+items: {
       1: {
         id: 1,
         color: "charcoal",
