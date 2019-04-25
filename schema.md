@@ -10,19 +10,19 @@
 | `session_token` | string    | not null, indexed, unique |
 | `created_at`    | datetime  | not null                  |
 | `updates_at`    | datetime  | not null                  |
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `email`, unique: true
+* index on `session_token`, unique: true
 ## `shoes`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
-| `name       | string    | not null              |
-| style       | string    | not null              |
-| material    | string    | not null              |
-| gender      | string    | not null              |
-| price       | integer   | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| `name`      | string    | not null              |
+| `style`     | string    | not null              |
+| `material`  | string    | not null              |
+| `gender`    | string    | not null              |
+| `price`     | integer   | not null              |
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
 ## `items`
 
 | column name | data type | details               |
