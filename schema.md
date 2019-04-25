@@ -26,10 +26,15 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| shoe_id     | integer   | not_null, foreign_key |
+| shoe_id     | integer   | not null, foreign key |
 | color       | string    | not null              |
 | size        | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 ## cart_items
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| item_id     | string    | not null, foreign key |
