@@ -27,20 +27,20 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| shoe_id     | integer   | not null, foreign key |
-| color       | string    | not null              |
-| size        | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-* shoe_id references shoes
-* index on shoe_id
+| `id`        | integer   | not null, primary key |
+| `shoe_id`   | integer   | not null, foreign key |
+| `color`     | string    | not null              |
+| `size`      | string    | not null              |
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
+* `shoe_id` references shoes
+* index on `shoe_id`
 ## `cart_items`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| item_id     | string    | not null, foreign key |
-* user_id references users
-* item_id references items
-* index on user_id
+| `id`        | integer   | not null, primary key |
+| `user_id`   | integer   | not null, foreign key |
+| `item_id`   | string    | not null, foreign key |
+* `user_id` references users
+* `item_id` references items
+* index on `user_id`
