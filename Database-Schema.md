@@ -1,8 +1,11 @@
-| shoes    | items   | cart_items | users           |
-|----------|---------|------------|-----------------|
-| id       | id      | id         | id              |
-| name     | shoe_id | user_id    | email           |
-| style    | color   | item_id    | first_name      |
-| material | size    |            | last_name       |
-| gender   |         |            | password_digest |
-| price    |         |            | session_token   |
+##users
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| email           | string    | not null, indexed         |
+| first_name      | string    |                           |
+| last_name       | string    |                           |
+| password_digest | string    | not null                  |
+| session_token   | string    | not null, indexed, unique |
+| created_at      | datetime  | not null                  |
+| updates_at      | datetime  | not null                  |
