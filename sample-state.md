@@ -1,6 +1,6 @@
+```js
 {
 entities: {
-
 items: {
       1: {
         id: 1,
