@@ -21,5 +21,5 @@ All Days, an Allbirds clone, is an online store that allows users to shop for sh
 * Users can add items to their cart
 * Logged in users can checkout
 
-**7. Production README (04/13/2018, 0.5 days)
+**7. Production README (04/13/2018, 0.5 days)**
 
