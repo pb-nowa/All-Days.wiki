@@ -3,7 +3,7 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns user information and all of the user's `cart_items`
+* `GET /api/users` - returns user information and `cart_items`
 * `POST /api/users` - sign up
 ### `session`
 * `POST /api/users` - log in
