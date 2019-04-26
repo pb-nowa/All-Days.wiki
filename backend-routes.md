@@ -11,5 +11,5 @@
 ### `shoes`
 ### `items`
 ### `cart_items`
-* `POST /api/cart_items/:user_id/items` - add an item to card
-* `DELETE /api/cart_items/:user_id/items`
+* `POST /api/cart_items/:user_id/items` - add an item to the cart
+* `DELETE /api/cart_items/:user_id/items` - remove an item from the cart
