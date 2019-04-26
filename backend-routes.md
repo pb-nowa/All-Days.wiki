@@ -2,8 +2,8 @@
 ## HTML
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
-### users
-### session
-### shoes
-### items
-### cart_items
+### `users`
+### `session`
+### `shoes`
+### `items`
+### `cart_items`
