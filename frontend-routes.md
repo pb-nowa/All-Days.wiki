@@ -7,10 +7,11 @@ Our components are organized as follows:
      * `Footer`
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
-
-API Endpoints
-users
-session
-shoes
-items
-cart_items
+* `/`
+* `/account`
+  * `SessionForm`(s)
+* `/collections/mens` or `/collections/womens`
+  * `ShoesIndex`
+* '/products/:shoe_name'
+* '/checkout'
+* '/pages'
