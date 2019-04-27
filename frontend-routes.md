@@ -13,10 +13,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SessionForm`(s)
 * `/collections/mens` or `/collections/womens`
   * `ItemsIndex`
-* '/products/:shoe_name'
+* `/products/:shoe_name`
   * `ShoesShow`
-* '/checkout'
+* `/checkout`
   * `CheckoutForm`
   * `CartItemsShow`
-* '/pages'
+* `/pages`
   * Additional information unrelated to the user
