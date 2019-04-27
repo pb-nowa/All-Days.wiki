@@ -3,12 +3,14 @@ Our components are organized as follows:
 * `Root`
    * `App`
      * `NavBar`
+     * `(main component goes here)`
+     * `Footer`
 
-The following routes, defined in `App`, will render components between 
-## HTML
-## API Endpoints
-### users
-### session
-### shoes
-### items
-### cart_items
+The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+
+API Endpoints
+users
+session
+shoes
+items
+cart_items
