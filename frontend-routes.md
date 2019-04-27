@@ -8,10 +8,15 @@ Our components are organized as follows:
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 * `/`
+  * `Home`
 * `/account`
   * `SessionForm`(s)
 * `/collections/mens` or `/collections/womens`
-  * `ShoesIndex`
+  * `ItemsIndex`
 * '/products/:shoe_name'
+  * `ShoesShow`
 * '/checkout'
+  * `CheckoutForm`
+  * `CartItemsShow`
 * '/pages'
+  * Additional information unrelated to the user
