@@ -26,9 +26,9 @@
     },
     shoes: {
       2: {
-        name: 11,
-        style: "runners",
-        material: "leather",
+        name: 12,
+        style: "comfort",
+        material: "wool",
         gender: "male",
         price: 99,
       },
