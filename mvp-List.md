@@ -8,17 +8,13 @@ All Days, an Allbirds clone, is an online store that allows users to shop for sh
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (purchase cart items)
 
-**3. Homepage and navbar to `ShoesShow` pages, `ItemsIndex`(mens & womens), and shopping cart (05/04/2018, 2 days)**
-* Users can navigate to different parts of the site from the home page.
-* Users may add items to the cart without being logged in.
+**3. Shoes pages (05/08/2018, 3 days)**
+* Users can view different item types by hovering or selecting different colors or sizes
+* Items can be added to the cart
 
 **4. Items index pages (05/06/2018, 2 days)**
 * Separate index pages for Women's and Men's
 * Users can filter different shoes and navigate to its corresponding `ShoesShow` page
-
-**5. Shoes pages (05/08/2018, 3 days)**
-* Users can view different item types by hovering or selecting different colors or sizes
-* Items can be added to the cart
 
 **6. Shopping cart (05/09/2018, 1 day)**
 * Users can add items to their cart
