@@ -40,6 +40,8 @@
 | `id`        | integer   | not null, primary key |
 | `user_id`   | integer   | foreign key           |
 | `status`    | string    | not null, foreign key |
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
 * user_id may be null to allow logged-out users to still add items to a cart
 ## `cart_items`
 | column name | data type | details               |
@@ -48,6 +50,8 @@
 | `cart_id`   | integer   | not null, foreign key |
 | `item_id`   | string    | not null, foreign key |
 | `quantity`  | integer   | not null              |
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
 * `cart_id` references `carts`
 * `item_id` references `items`
 * index on `user_id`
