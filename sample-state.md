@@ -18,11 +18,10 @@
         shoeId: 13,
       }
     },
-    users: {
+    user: {
       11: {
         id: 11,
-        email: "teyu@gmail.com",
-        cartItems: [24, 25, 35],        
+        email: "teyu@gmail.com",        
     },
     shoes: {
       2: {
@@ -32,14 +31,23 @@
         gender: "male",
         price: 99,
       },
+    cart: {
+      452: {
+        userId: 11,
+        status: "pending"
+      },
+      286: {
+        userId: 11,
+        status: "purchased"
+      }
+    }
     }
   },
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Incorrect email/password combination"],
-    paymentForm: ["Payment information must be valid"],
+    session: ["Incorrect email/password combination"]
   },
-  session: { currentUserId: 11 }
+  session: { id: 11 }
 }
