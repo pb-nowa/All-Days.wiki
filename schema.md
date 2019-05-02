@@ -47,6 +47,7 @@
 | `id`        | integer   | not null, primary key |
 | `cart_id`   | integer   | not null, foreign key |
 | `item_id`   | string    | not null, foreign key |
+| `quantity`  | integer   | not null              |
 * `cart_id` references `carts`
 * `item_id` references `items`
 * index on `user_id`
