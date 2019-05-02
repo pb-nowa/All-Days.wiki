@@ -45,6 +45,22 @@
         updatedAt: "2019-02-03T05:02:36+00:01" 
       }
     }
+    cartItems: {
+      74: {
+        cartId: 452,
+        itemId: 1,
+        quantity: 1
+      },
+      75: {
+        cartId: 452,
+        itemId: 2,
+        quantity: 1 
+      },
+      7: {
+        cartId: 286,
+        itemId: 3,
+        quantity: 1,
+      }
     }
   },
   ui: {
