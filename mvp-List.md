@@ -17,7 +17,8 @@ All Days, an Allbirds clone, is an online store that allows users to shop for sh
 * There is a button to add items to the cart
 
 **5. Users can upload reviews**
-* The review will appear underneath the Shoe page. Reviews may only be added if logged in.
+* The review will appear underneath the Shoe page 
+* Reviews may only be added if logged in
 
 **6. Shopping cart (05/09/2018, 1 day)**
 * Users can add items to their cart (showing quantity)
